@@ -1,0 +1,22 @@
+[project]
+name = "otel-demo"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "FlomoN", email = "florian.giger@vent.io"},
+]
+dependencies = [
+    "fastapi[standard]>=0.117.1",
+    "opentelemetry-distro>=0.58b0",
+    "azure-monitor-opentelemetry-exporter>=1.0.0b42",
+    "python-dotenv>=1.1.1",
+    "opentelemetry-instrumentation-fastapi>=0.58b0",
+    "opentelemetry-instrumentation-logging>=0.58b0",
+]
+requires-python = "==3.11.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
